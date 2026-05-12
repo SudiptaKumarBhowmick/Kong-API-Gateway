@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="DC/DC.csproj" />
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
+  <Project Path="Marvel/Marvel.csproj" />
+</Solution>

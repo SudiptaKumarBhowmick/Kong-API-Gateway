@@ -1,0 +1,19 @@
+_format_version: "3.0"
+
+services:
+
+  - name: dc-service
+    url: http://host.docker.internal:7001
+
+    routes:
+      - name: dc-route
+        paths:
+          - /dc
+
+  - name: marvel-service
+    url: http://host.docker.internal:7002
+
+    routes:
+      - name: marvel-route
+        paths:
+          - /marvel

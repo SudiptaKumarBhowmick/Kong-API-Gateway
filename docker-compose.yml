@@ -1,0 +1,26 @@
+version: '3.7'
+services:
+  dc:
+    image: ${DOCKER_REGISTRY-}dc
+    build:
+      context: ./DC
+      dockerfile: Dockerfile
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+    ports: 
+      - "7001:8080"
+
+  marvel:
+    image: ${DOCKER_REGISTRY-}marvel
+    build:
+      context: ./Marvel
+      dockerfile: Dockerfile
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+    ports: 
+      - "7002:8080"
+networks: 
+  default:
+    name: kong-comic-net

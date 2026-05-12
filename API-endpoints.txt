@@ -1,0 +1,20 @@
+***********To Run two services (DC and Marvel)***************
+1. Go to inside the KongAPIGateway folder or where the solution file exist.
+2. Open the cmd.
+3. Run "docker-compose build".
+4. Run "docker-compose up".
+
+URL's to hit
+http://localhost:7001/JusticeLeague/Strongest
+http://localhost:7002/api/Avengers/Strongest
+
+
+***********To Run Kong***************
+1. Go to inside the kong-demo folder.
+2. Open the cmd.
+3. Run "docker-compose up".
+
+URL's to hit
+With Kong API Gateway
+http://localhost:8000/dc/JusticeLeague/Strongest
+http://localhost:8000/marvel/api/Avengers/Strongest
